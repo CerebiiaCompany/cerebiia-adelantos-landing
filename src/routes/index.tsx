@@ -27,9 +27,9 @@ const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent
   "Hola, quiero conocer ZÜPA para los empleados de mi empresa.",
 )}`;
 
-/* Aplicación de ZÜPA (empleados y empresas). Se puede sobrescribir con VITE_APP_URL. */
-const APP_URL = (import.meta.env.VITE_APP_URL as string | undefined) ?? "https://app.zupapp.co";
-const LOGIN_URL = `${APP_URL}/login`;
+/* Aplicación de ZÜPA (empleados y empresas). */
+const APP_URL = "https://app.zupapp.co";
+const LOGIN_URL = `${APP_URL}/`;
 const ACTIVATE_URL = `${APP_URL}/registro?activar=1`;
 
 const cop = new Intl.NumberFormat("es-CO", { maximumFractionDigits: 0 });
