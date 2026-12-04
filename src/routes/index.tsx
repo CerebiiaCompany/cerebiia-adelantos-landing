@@ -205,7 +205,6 @@ function Index() {
         <HowItWorks />
         <Simulator />
         <ForCompanies />
-        <FinalCta />
       </main>
       <Footer />
     </div>
@@ -314,7 +313,6 @@ function Nav() {
           >
             Ingresar
           </a>
-          <WhatsAppButton className="min-h-11 px-4 py-2.5 text-sm">Agendar demo</WhatsAppButton>
         </div>
       </div>
     </header>
@@ -337,7 +335,6 @@ function Hero() {
             ZÜPA pone el dinero; tu empresa solo descuenta las cuotas en la nómina.
           </p>
           <div className="hero-in mt-8 grid gap-3 sm:mt-9 sm:flex sm:flex-wrap sm:items-center" style={delay(340)}>
-            <WhatsAppButton className="w-full px-6 py-3.5 text-base sm:w-auto">Agendar una demo</WhatsAppButton>
             <a
               href="#como-funciona"
               className="inline-flex w-full items-center justify-center rounded-xl border border-white/20 px-6 py-3.5 text-base font-medium text-white sm:w-auto transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime"
@@ -1231,67 +1228,6 @@ function DashboardMockup() {
   );
 }
 
-/* ---------- CTA final ---------- */
-
-function FinalCta() {
-  return (
-    <section className="bg-navy px-5 pb-20 pt-6 sm:px-6 sm:pb-28 sm:pt-10">
-      <div
-        data-reveal="scale"
-        className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-lime px-7 py-12 text-navy sm:px-14 sm:py-16 lg:px-16 lg:py-20 shadow-[0_25px_60px_-15px_rgba(216,255,62,0.22)]"
-      >
-        {/* Formas y brillos sutiles de fondo para dar profundidad */}
-        <div
-          className="pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full bg-white/25 blur-3xl"
-          aria-hidden
-        />
-        <div
-          className="pointer-events-none absolute -bottom-24 -left-20 h-72 w-72 rounded-full bg-navy/10 blur-2xl"
-          aria-hidden
-        />
-
-        <div className="relative z-10">
-          <div className="inline-flex items-center gap-2 rounded-full bg-navy/10 px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-navy">
-            <span className="h-2 w-2 rounded-full bg-navy" />
-            Sin costo de implementación · Listo en 48 horas
-          </div>
-
-          <h2 className="mt-6 max-w-3xl text-balance font-display text-[clamp(2.2rem,4.5vw,3.75rem)] font-extrabold leading-[1.04] tracking-[-0.03em] text-navy">
-            Lleva ZÜPA a tu empresa este mes.
-          </h2>
-
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-navy/85 sm:text-xl">
-            Agenda 20 minutos por WhatsApp y te mostramos el panel de empresa y cómo se ve el cierre de
-            nómina con tus números.
-          </p>
-
-          <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2.5 text-sm font-semibold text-navy/90">
-            <span className="inline-flex items-center gap-2">
-              <Check className="h-4 w-4 shrink-0 stroke-[2.5]" /> Tu empresa paga $0
-            </span>
-            <span className="inline-flex items-center gap-2">
-              <Check className="h-4 w-4 shrink-0 stroke-[2.5]" /> Carga rápida con Excel
-            </span>
-            <span className="inline-flex items-center gap-2">
-              <Check className="h-4 w-4 shrink-0 stroke-[2.5]" /> Sin permanencia obligatoria
-            </span>
-          </div>
-
-          <div className="mt-8 flex flex-col items-start gap-4 sm:mt-10 sm:flex-row sm:items-center">
-            <WhatsAppButton
-              tone="navy"
-              className="w-full whitespace-nowrap px-8 py-4 text-base font-bold shadow-lg transition-all hover:shadow-xl sm:w-auto"
-            >
-              Agendar demo por WhatsApp
-            </WhatsAppButton>
-            <span className="text-xs font-medium text-navy/70">Atención directa · Respuesta en minutos</span>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 /* ---------- Footer ---------- */
 
 function Footer() {
@@ -1350,7 +1286,7 @@ function Footer() {
         <div data-reveal style={delay(200)}>
           <h2 className="text-sm font-semibold text-white">Habla con nosotros</h2>
           <p className="mt-4 text-[15px] leading-relaxed text-lavender">
-            Te mostramos ZÜPA con los números de tu empresa en una llamada de 20 minutos.
+            ¿Tienes preguntas sobre ZÜPA para tu empresa? Escríbenos y te respondemos.
           </p>
           <a
             href={WHATSAPP_URL}
