@@ -22,7 +22,7 @@ const TARIFA_POR_CUOTA = 8_000;
 const TOPE_PORCENTAJE = 30;
 const MAX_CUOTAS = 3;
 
-const WHATSAPP_NUMBER = "573209576723"; // +57 320 957 6723
+const WHATSAPP_NUMBER = "573154689544"; // +57 315 468 9544
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   "Hola, quiero conocer ZÜPA para los empleados de mi empresa.",
 )}`;
@@ -1294,7 +1294,7 @@ function Footer() {
             rel="noopener noreferrer"
             className="mt-3 inline-block rounded font-display text-xl font-bold text-white transition-colors hover:text-lime focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime"
           >
-            +57 320 957 6723
+            +57 315 468 9544
           </a>
           <div className="mt-5">
             <WhatsAppButton className="px-5 py-3 text-sm">Escribir por WhatsApp</WhatsAppButton>
